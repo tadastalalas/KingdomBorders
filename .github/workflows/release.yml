@@ -9,8 +9,6 @@ on:
 jobs:
   release:
     uses: tadastalalas/BannerlordModRelease/.github/workflows/release.yml@main
-    with:
-      archive-old: false   # only for the first latest-only release, then delete both lines
     permissions:
       contents: write
     secrets:
