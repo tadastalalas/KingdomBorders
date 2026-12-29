@@ -1,5 +1,5 @@
 [center][size=4]Shows [color=#93c47d]kingdom borders[/color], a [color=#93c47d]territory colour tint[/color] and [color=#93c47d]kingdom name labels[/color] on the campaign map.[/size]
-[i][color=#93c47d]The idea and original code are by [/color][url=https://www.nexusmods.com/profile/BabyLettuce]BabyLettuce[/url][color=#93c47d] - I turned it into a standalone mod and expanded it.[/color][/i]
+[i][color=#93c47d]The idea and original code are by [/color][color=#ffff00]BabyLettuce[/color][color=#93c47d] - I turned it into a standalone mod and expanded it.[/color][/i]
 
 [color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
 
@@ -113,7 +113,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
    Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]KingdomBorders[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
-   Thanks to [url=https://www.nexusmods.com/profile/BabyLettuce]BabyLettuce[/url] for the original idea and code.
+   Thanks to [color=#ffff00]BabyLettuce[/color] for the original idea and code.
    Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
    Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
    Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
