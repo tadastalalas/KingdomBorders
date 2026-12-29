@@ -6,7 +6,8 @@ The mod saves nothing, so it can be added or removed anytime.
 
 - **Download:** [Nexus Mods](https://www.nexusmods.com/mountandblade2bannerlord/mods/10699)
 - **Game version:** 1.5.7
-- **Required:** [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006), [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612)
+- **Required:** [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006)
+- **Optional:** [Mod Configuration Menu](https://www.nexusmods.com/mountandblade2bannerlord/mods/612), for changing the settings in game
 
 ## Features
 

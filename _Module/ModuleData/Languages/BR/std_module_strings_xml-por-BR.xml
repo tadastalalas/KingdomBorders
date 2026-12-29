@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="Desempenho" />
 		<string id="KB_GG5BW78w88" text="Resolução da Grade" />
 		<string id="KB_r5mBKIWelk" text="Resolução da grade de território usada para calcular as fronteiras. Valores mais altos produzem fronteiras mais precisas ao custo do desempenho durante a reconstrução. [Padrão: 150]" />
-		<string id="KB_Y0GmZgp0H3" text="Ativar Registro de Depuração" />
-		<string id="KB_mvcbyndDid" text="Grava informações de diagnóstico detalhadas em KingdomBorders.log na pasta logs dentro da pasta do mod. Desative para evitar escritas em disco desnecessárias. [Padrão: desativado]" />
+		<string id="KB_Y0GmZgp0H3" text="Registro para depuração" />
+		<string id="KB_mvcbyndDid" text="Registro para depuração (somente em inglês). [Padrão: desabilitado]" />
 		<string id="KB_Xsi6Fl5Zp6" text="Suavização de Cantos" />
 		<string id="KB_GEvl58fFtW" text="Número de iterações de suavização aplicadas aos cantos da fronteira. Valores mais altos produzem curvas mais suaves, mas aumentam a geometria e o custo de reconstrução. [Padrão: 3]" />
 		<string id="KB_ModeOff" text="Fronteiras: desativadas" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="Rótulos com o Nome dos Reinos" />
 		<string id="KB_LabelsHint" text="Mostra o nome de cada reino e a quantidade de feudos/clãs sobre o seu território quando o zoom está afastado. [Padrão: ativado]" />
 		<string id="KB_LabelHeight" text="Altura dos Rótulos" />
-		<string id="KB_LabelHeightHint" text="Altura da câmera acima da qual os rótulos dos reinos são exibidos. Com o Registro de Depuração ativado, a mensagem da tecla de atalho mostra a altura atual da câmera. [Padrão: 300]" />
+		<string id="KB_LabelHeightHint" text="Altura da câmera acima da qual os rótulos dos reinos são exibidos. Com o Registro para depuração ativado, a tecla de atalho grava a altura atual da câmera no arquivo de registro. [Padrão: 300]" />
 		<string id="KB_TownPlateHeight" text="Ocultar Placas de Cidades Acima de" />
 		<string id="KB_TownPlateHeightHint" text="Altura da câmera acima da qual as placas de nome das cidades são ocultadas, assim como o jogo original oculta as placas de aldeias/castelos. 0 = nunca. [Padrão: 600]" />
 		<string id="KB_Style" text="Estilo da Fronteira" />
-		<string id="KB_StyleHint" text="Faixas contínuas, tracejadas ou pontilhadas. [Padrão: Solid]" />
+		<string id="KB_StyleHint" text="Faixas contínuas, tracejadas ou pontilhadas. [Padrão: Contínua]" />
 		<string id="KB_Emph" text="Destacar o Reino do Jogador" />
 		<string id="KB_EmphHint" text="As faixas do seu reino ficam mais largas e mais claras; as demais ficam esmaecidas. [Padrão: desativado]" />
 		<string id="KB_War" text="Pulsar Fronteiras em Guerra" />
 		<string id="KB_WarHint" text="As faixas entre reinos em guerra pulsam. [Padrão: ativado]" />
 		<string id="KB_Glow" text="Brilho nas Fronteiras Alteradas Recentemente" />
 		<string id="KB_GlowHint" text="A fronteira recém-conquistada brilha por um dia. [Padrão: ativado]" />
+		<string id="KB_FnDxbxR" text="Configurações técnicas" />
+		<string id="KB_f5lgaDL" text="Contínua" />
+		<string id="KB_9mdg8W6" text="Tracejada" />
+		<string id="KB_UlZisbN" text="Pontilhada" />
 	</strings>
 </base>

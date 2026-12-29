@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="Performance" />
 		<string id="KB_GG5BW78w88" text="Résolution de la grille" />
 		<string id="KB_r5mBKIWelk" text="Résolution de la grille de territoire utilisée pour calculer les frontières. Des valeurs plus élevées produisent des frontières plus précises au prix des performances lors de la reconstruction. [Défaut : 150]" />
-		<string id="KB_Y0GmZgp0H3" text="Activer la journalisation de débogage" />
-		<string id="KB_mvcbyndDid" text="Écrit des informations de diagnostic détaillées dans KingdomBorders.log, dans le dossier logs du dossier du mod. Désactivez pour éviter des écritures disque inutiles. [Défaut : désactivé]" />
+		<string id="KB_Y0GmZgp0H3" text="Journalisation pour le débogage" />
+		<string id="KB_mvcbyndDid" text="Journalisation pour le débogage (anglais uniquement). [Par défaut : désactivé]" />
 		<string id="KB_Xsi6Fl5Zp6" text="Lissage des angles" />
 		<string id="KB_GEvl58fFtW" text="Nombre d'itérations de lissage appliquées aux angles des frontières. Des valeurs plus élevées produisent des courbes plus lisses mais augmentent la géométrie et le coût de reconstruction. [Défaut : 3]" />
 		<string id="KB_ModeOff" text="Frontières : désactivées" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="Étiquettes de nom des royaumes" />
 		<string id="KB_LabelsHint" text="Affiche le nom de chaque royaume et son nombre de fiefs/clans au-dessus de son territoire en vue éloignée. [Défaut : activé]" />
 		<string id="KB_LabelHeight" text="Hauteur des étiquettes" />
-		<string id="KB_LabelHeightHint" text="Hauteur de la caméra au-dessus de laquelle les étiquettes des royaumes sont affichées. Avec la journalisation de débogage activée, le message du raccourci indique la hauteur actuelle de la caméra. [Défaut : 300]" />
+		<string id="KB_LabelHeightHint" text="Hauteur de la caméra au-dessus de laquelle les étiquettes des royaumes sont affichées. Avec la journalisation pour le débogage activée, le raccourci écrit la hauteur actuelle de la caméra dans le fichier journal. [Défaut : 300]" />
 		<string id="KB_TownPlateHeight" text="Masquer les plaques des villes au-dessus de" />
 		<string id="KB_TownPlateHeightHint" text="Hauteur de la caméra au-dessus de laquelle les plaques de nom des villes sont masquées, comme le jeu de base masque celles des villages/châteaux. 0 = jamais. [Défaut : 600]" />
 		<string id="KB_Style" text="Style de frontière" />
-		<string id="KB_StyleHint" text="Bandes continues, en tirets ou en pointillés. [Défaut : Solid]" />
+		<string id="KB_StyleHint" text="Bandes continues, en tirets ou en pointillés. [Défaut : Continue]" />
 		<string id="KB_Emph" text="Mettre en valeur le royaume du joueur" />
 		<string id="KB_EmphHint" text="Les bandes de votre royaume sont plus larges et plus claires ; les autres sont atténuées. [Défaut : désactivé]" />
 		<string id="KB_War" text="Faire pulser les frontières en guerre" />
 		<string id="KB_WarHint" text="Les bandes entre royaumes en guerre pulsent. [Défaut : activé]" />
 		<string id="KB_Glow" text="Faire briller les frontières récemment modifiées" />
 		<string id="KB_GlowHint" text="Une frontière nouvellement gagnée brille pendant un jour. [Défaut : activé]" />
+		<string id="KB_FnDxbxR" text="Paramètres techniques" />
+		<string id="KB_f5lgaDL" text="Continue" />
+		<string id="KB_9mdg8W6" text="Tirets" />
+		<string id="KB_UlZisbN" text="Pointillés" />
 	</strings>
 </base>

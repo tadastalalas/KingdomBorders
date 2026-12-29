@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="パフォーマンス" />
 		<string id="KB_GG5BW78w88" text="グリッド解像度" />
 		<string id="KB_r5mBKIWelk" text="国境の計算に使用される領土グリッドの解像度です。値を高くするとより精密な国境になりますが、再構築時のパフォーマンスが低下します。[デフォルト: 150]" />
-		<string id="KB_Y0GmZgp0H3" text="デバッグログを有効にする" />
-		<string id="KB_mvcbyndDid" text="Modフォルダ内のlogsフォルダにあるKingdomBorders.logに詳細な診断情報を書き込みます。不要なディスク書き込みを避けるには無効にしてください。[デフォルト: 無効]" />
+		<string id="KB_Y0GmZgp0H3" text="デバッグ用ログ" />
+		<string id="KB_mvcbyndDid" text="デバッグ用ログ（英語のみ）。[デフォルト: 無効]" />
 		<string id="KB_Xsi6Fl5Zp6" text="コーナースムージング" />
 		<string id="KB_GEvl58fFtW" text="国境の角に適用される平滑化の反復回数です。値を高くするとカーブが滑らかになりますが、ジオメトリと再構築コストが増加します。[デフォルト: 3]" />
 		<string id="KB_ModeOff" text="国境: オフ" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="王国名ラベル" />
 		<string id="KB_LabelsHint" text="ズームアウト時に、各王国の名前と領地/クランの数をその領土の上に表示します。[デフォルト: 有効]" />
 		<string id="KB_LabelHeight" text="ラベルの高度" />
-		<string id="KB_LabelHeightHint" text="王国ラベルが表示されるようになるカメラの高度です。デバッグログが有効な場合、ホットキーのメッセージに現在のカメラ高度が表示されます。[デフォルト: 300]" />
+		<string id="KB_LabelHeightHint" text="王国ラベルが表示されるようになるカメラの高度です。デバッグ用ログが有効な場合、ホットキーを押すと現在のカメラ高度がログファイルに書き込まれます。[デフォルト: 300]" />
 		<string id="KB_TownPlateHeight" text="都市のネームプレートを非表示にする高度" />
 		<string id="KB_TownPlateHeightHint" text="この高度を超えると都市のネームプレートが非表示になります。バニラが村/城のネームプレートを非表示にするのと同様です。0 = 非表示にしない。[デフォルト: 600]" />
 		<string id="KB_Style" text="国境のスタイル" />
-		<string id="KB_StyleHint" text="実線、破線、点線の国境線です。[デフォルト: Solid]" />
+		<string id="KB_StyleHint" text="実線、破線、点線の国境線です。[デフォルト: 実線]" />
 		<string id="KB_Emph" text="プレイヤー王国を強調" />
 		<string id="KB_EmphHint" text="自分の王国の国境線は太く明るくなり、他の国境線は薄くなります。[デフォルト: 無効]" />
 		<string id="KB_War" text="戦争中の国境を点滅" />
 		<string id="KB_WarHint" text="戦争中の王国間の国境線が点滅します。[デフォルト: 有効]" />
 		<string id="KB_Glow" text="最近変化した国境を光らせる" />
 		<string id="KB_GlowHint" text="新たに獲得した国境が1日間光ります。[デフォルト: 有効]" />
+		<string id="KB_FnDxbxR" text="技術設定" />
+		<string id="KB_f5lgaDL" text="実線" />
+		<string id="KB_9mdg8W6" text="破線" />
+		<string id="KB_UlZisbN" text="点線" />
 	</strings>
 </base>

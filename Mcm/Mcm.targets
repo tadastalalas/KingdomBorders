@@ -1,0 +1,23 @@
+<Project>
+
+	<!-- Builds the files in this folder into <ModuleId>.MCM.dll, next to the main DLL. The game reads every type of the main DLL at launch and
+	     stops when MCM is missing and one of them is built on MCM. The mod loads this second DLL only when MCM is there (Core\McmBridge.cs). -->
+	<ItemGroup>
+		<InternalsVisibleTo Include="$(ModuleId).MCM" />
+		<Compile Remove="Mcm\**" Condition="'$(DesignTimeBuild)' != 'true'" />
+	</ItemGroup>
+
+	<Target Name="BuildMcmDll" AfterTargets="CopyFilesToOutputDirectory" Condition="'$(DesignTimeBuild)' != 'true'">
+		<ItemGroup>
+			<McmSource Include="$(MSBuildProjectDirectory)\Mcm\**\*.cs" />
+			<McmSource Include="$(GeneratedAssemblyInfoFile)" />
+		</ItemGroup>
+		<Csc Sources="@(McmSource)"
+		     References="@(ReferencePathWithRefAssemblies);@(IntermediateAssembly->'%(FullPath)')"
+		     OutputAssembly="$(TargetDir)$(ModuleId).MCM.dll" PdbFile="$(TargetDir)$(ModuleId).MCM.pdb" DebugType="portable"
+		     TargetType="library" Deterministic="true" Optimize="$(Optimize)" NoConfig="true" NoStandardLib="true"
+		     LangVersion="$(LangVersion)" Nullable="$(Nullable)" DefineConstants="$(DefineConstants)" DisabledWarnings="$(NoWarn)"
+		     ToolExe="$(CscToolExe)" ToolPath="$(CscToolPath)" />
+	</Target>
+
+</Project>

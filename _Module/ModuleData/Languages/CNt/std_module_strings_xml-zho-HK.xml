@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="效能" />
 		<string id="KB_GG5BW78w88" text="網格解析度" />
 		<string id="KB_r5mBKIWelk" text="用於計算邊界的領土網格解析度。數值越高，邊界越精確，但重建效能會降低。[預設值：150]" />
-		<string id="KB_Y0GmZgp0H3" text="啟用偵錯記錄" />
-		<string id="KB_mvcbyndDid" text="將詳細的診斷資訊寫入模組資料夾內 logs 資料夾中的 KingdomBorders.log。停用可避免不必要的磁碟寫入。[預設：已關閉]" />
+		<string id="KB_Y0GmZgp0H3" text="除錯日誌" />
+		<string id="KB_mvcbyndDid" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
 		<string id="KB_Xsi6Fl5Zp6" text="轉角平滑" />
 		<string id="KB_GEvl58fFtW" text="套用於邊界轉角的平滑迭代次數。數值越高，曲線越平滑，但會增加幾何複雜度與重建成本。[預設值：3]" />
 		<string id="KB_ModeOff" text="邊界：關閉" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="王國名稱標籤" />
 		<string id="KB_LabelsHint" text="鏡頭拉遠時，在各王國領土上方顯示其名稱以及封地/家族數量。[預設：已開啟]" />
 		<string id="KB_LabelHeight" text="標籤高度" />
-		<string id="KB_LabelHeightHint" text="鏡頭高於此高度時顯示王國標籤。啟用偵錯記錄後，快捷鍵提示訊息會顯示目前鏡頭高度。[預設值：300]" />
+		<string id="KB_LabelHeightHint" text="鏡頭高於此高度時顯示王國標籤。啟用除錯日誌後，按下快捷鍵會將目前鏡頭高度寫入日誌檔案。[預設值：300]" />
 		<string id="KB_TownPlateHeight" text="高於此高度時隱藏城鎮名牌" />
 		<string id="KB_TownPlateHeightHint" text="鏡頭高於此高度時隱藏城鎮名牌，與原版隱藏村莊/城堡名牌的方式相同。0 = 從不隱藏。[預設值：600]" />
 		<string id="KB_Style" text="邊界樣式" />
-		<string id="KB_StyleHint" text="實線、虛線或點線邊界帶。[預設值：Solid]" />
+		<string id="KB_StyleHint" text="實線、虛線或點線邊界帶。[預設值：實線]" />
 		<string id="KB_Emph" text="突顯玩家王國" />
 		<string id="KB_EmphHint" text="你的王國的邊界帶更寬、更亮；其他邊界帶會變暗淡。[預設：已關閉]" />
 		<string id="KB_War" text="交戰邊界閃爍" />
 		<string id="KB_WarHint" text="交戰王國之間的邊界帶會閃爍。[預設：已開啟]" />
 		<string id="KB_Glow" text="標示最近變動的邊界" />
 		<string id="KB_GlowHint" text="新獲得的邊界會發光一天。[預設：已開啟]" />
+		<string id="KB_FnDxbxR" text="技術設定" />
+		<string id="KB_f5lgaDL" text="實線" />
+		<string id="KB_9mdg8W6" text="虛線" />
+		<string id="KB_UlZisbN" text="點線" />
 	</strings>
 </base>

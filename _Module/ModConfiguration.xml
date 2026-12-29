@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModConfiguration>
+    <VisibilitySettings>
+        <FadeStartHeight>30</FadeStartHeight>  <!-- 0 to 300 -->
+        <FullOpacityHeight>300</FullOpacityHeight>  <!-- 50 to 500 -->
+        <ToggleBordersHotkey>M</ToggleBordersHotkey>  <!-- e.g. M, Alt+B, Ctrl+Shift+F5; empty = no hotkey -->
+        <OnlyPlayerBorders>false</OnlyPlayerBorders>
+        <ShowTerritoryTint>true</ShowTerritoryTint>
+        <TintOpacity>0.15</TintOpacity>  <!-- 0.05 to 0.5 -->
+        <ShowKingdomLabels>true</ShowKingdomLabels>
+        <LabelHeight>300</LabelHeight>  <!-- 20 to 300 -->
+        <TownNameplateHideHeight>600</TownNameplateHideHeight>  <!-- 0 to 800, 0 = never -->
+    </VisibilitySettings>
+    <AppearanceSettings>
+        <BorderWidth>1.05</BorderWidth>  <!-- 0.5 to 5.0 -->
+        <BorderGap>0.30</BorderGap>  <!-- 0.0 to 2.0 -->
+        <HeightOffset>0.55</HeightOffset>  <!-- 0.1 to 3.0 -->
+        <CornerSmoothing>3</CornerSmoothing>  <!-- 0 to 6 -->
+        <BorderStyle>Solid</BorderStyle>  <!-- Solid | Dashed | Dotted -->
+        <EmphasizePlayerKingdom>false</EmphasizePlayerKingdom>
+        <HighlightWarBorders>true</HighlightWarBorders>
+        <HighlightRecentChanges>true</HighlightRecentChanges>
+    </AppearanceSettings>
+    <PerformanceSettings>
+        <GridResolution>150</GridResolution>  <!-- 50 to 300 -->
+    </PerformanceSettings>
+    <ExperimentalSettings>
+        <ShowBordersOnWater>false</ShowBordersOnWater>
+    </ExperimentalSettings>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

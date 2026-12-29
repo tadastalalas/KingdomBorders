@@ -1,3 +1,10 @@
+KB v1.5.7.2 :
+
+- Mod Configuration Menu is now optional. Without it, the settings are in ModConfiguration.xml in the mod folder.
+- The names of the border styles in the settings are now translated.
+- "Enable Debug Logging" is now "Logging for debugging", at the end of the settings in "Technical settings". If you had it on, turn it on again.
+   It writes everything to the log file and no longer shows messages on the map.
+
 KB v1.5.7.1 :
 
 - This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.

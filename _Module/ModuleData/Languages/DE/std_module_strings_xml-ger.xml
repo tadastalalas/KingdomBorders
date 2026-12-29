@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="Leistung" />
 		<string id="KB_GG5BW78w88" text="Rasterauflösung" />
 		<string id="KB_r5mBKIWelk" text="Auflösung des Territoriumsrasters zur Grenzberechnung. Höhere Werte erzeugen präzisere Grenzen, verringern jedoch die Leistung beim Neuaufbau. [Standard: 150]" />
-		<string id="KB_Y0GmZgp0H3" text="Debug-Protokollierung aktivieren" />
-		<string id="KB_mvcbyndDid" text="Schreibt detaillierte Diagnoseinformationen in die Datei KingdomBorders.log im Ordner logs im Mod-Ordner. Deaktivieren, um unnötige Festplattenzugriffe zu vermeiden. [Standard: deaktiviert]" />
+		<string id="KB_Y0GmZgp0H3" text="Protokollierung für Debugging" />
+		<string id="KB_mvcbyndDid" text="Protokollierung für Debugging (nur Englisch). [Standard: deaktiviert]" />
 		<string id="KB_Xsi6Fl5Zp6" text="Eckenglättung" />
 		<string id="KB_GEvl58fFtW" text="Anzahl der Glättungsdurchläufe für Grenzecken. Höhere Werte erzeugen glattere Kurven, erhöhen aber Geometrie und Neuaufbaukosten. [Standard: 3]" />
 		<string id="KB_ModeOff" text="Grenzen: aus" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="Namensbeschriftungen der Königreiche" />
 		<string id="KB_LabelsHint" text="Zeigt beim Herauszoomen den Namen jedes Königreichs sowie die Anzahl seiner Lehen/Clans über seinem Gebiet. [Standard: aktiviert]" />
 		<string id="KB_LabelHeight" text="Beschriftungshöhe" />
-		<string id="KB_LabelHeightHint" text="Kamerahöhe, oberhalb der die Königreichsbeschriftungen angezeigt werden. Bei aktivierter Debug-Protokollierung zeigt die Hotkey-Meldung die aktuelle Kamerahöhe. [Standard: 300]" />
+		<string id="KB_LabelHeightHint" text="Kamerahöhe, oberhalb der die Königreichsbeschriftungen angezeigt werden. Bei aktivierter Protokollierung für Debugging schreibt der Hotkey die aktuelle Kamerahöhe in die Protokolldatei. [Standard: 300]" />
 		<string id="KB_TownPlateHeight" text="Stadt-Namensschilder ausblenden über" />
 		<string id="KB_TownPlateHeightHint" text="Kamerahöhe, oberhalb der die Namensschilder von Städten ausgeblendet werden, so wie das Grundspiel die Schilder von Dörfern/Burgen ausblendet. 0 = nie. [Standard: 600]" />
 		<string id="KB_Style" text="Grenzstil" />
-		<string id="KB_StyleHint" text="Durchgezogene, gestrichelte oder gepunktete Streifen. [Standard: Solid]" />
+		<string id="KB_StyleHint" text="Durchgezogene, gestrichelte oder gepunktete Streifen. [Standard: Durchgezogen]" />
 		<string id="KB_Emph" text="Spielerkönigreich hervorheben" />
 		<string id="KB_EmphHint" text="Die Streifen deines Königreichs sind breiter und heller; andere werden abgeschwächt. [Standard: deaktiviert]" />
 		<string id="KB_War" text="Grenzen im Krieg pulsieren lassen" />
 		<string id="KB_WarHint" text="Streifen zwischen Königreichen im Krieg pulsieren. [Standard: aktiviert]" />
 		<string id="KB_Glow" text="Kürzlich geänderte Grenzen leuchten lassen" />
 		<string id="KB_GlowHint" text="Eine neu gewonnene Grenze leuchtet einen Tag lang. [Standard: aktiviert]" />
+		<string id="KB_FnDxbxR" text="Technische Einstellungen" />
+		<string id="KB_f5lgaDL" text="Durchgezogen" />
+		<string id="KB_9mdg8W6" text="Gestrichelt" />
+		<string id="KB_UlZisbN" text="Gepunktet" />
 	</strings>
 </base>

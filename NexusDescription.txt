@@ -16,16 +16,18 @@
    Now you [color=#93c47d]see which land belongs to whom[/color], and the map [color=#93c47d]follows every change[/color] while you play.
 
 [color=#ffff00][size=4]Quick answers[/size][/color]
-   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and Mod Configuration Menu, and play.
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and play.
 
 [color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] Borders and kingdom names are there from the start, and the [color=#f1c232]M[/color] key brings in the territory tint. The settings are only there if you want to change something.
 [color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
 [color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It writes nothing into your save, so you can also remove it anytime.
-[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony and Mod Configuration Menu.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony.
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only a mod that also [color=#e06666]draws on the campaign map[/color] or [color=#e06666]hides town names[/color] overlaps with it. If you see something strange with another mod, tell me.
 
-[color=#ffff00][size=4]What's new in v1.5.7.1 (since v1.5.7.0)[/size][/color]
-[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
+[color=#ffd966]   Mod Configuration Menu is now optional. Without it, you change the settings in a file in the mod folder.[/color]
+[color=#93c47d]   The names of the border styles in the settings are translated.[/color]
+[color=#ffd966]   "Enable Debug Logging" is now called "Logging for debugging". It only writes to the log file, no longer to the map. If you had it on, turn it on again.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
 [color=#6fa8dc][size=3]Kingdom borders[/size][/color]
@@ -79,11 +81,13 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffd966]   Glow Recently Changed Borders[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Performance[/color]
 [color=#ffd966]   Grid Resolution[/color] - 50 to 300, default [color=#93c47d]150[/color] (higher = more precise borders, but drawing them again takes longer)
-[color=#ffd966]   Enable Debug Logging[/color] - default [color=#e06666]off[/color]
 [color=#6fa8dc]Experimental[/color]
 [color=#ffd966]   Show Borders on Water[/color] - default [color=#e06666]off[/color]
+[color=#6fa8dc]Technical settings[/color]
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
 
-   Change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]KingdomBorders[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
 [color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
@@ -95,18 +99,18 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 
 [color=#ffff00][size=4]Requirements[/size][/color]
 [color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url]
-[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url]
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for changing the settings in game.
 
 [color=#ffff00][size=4]Installation[/size][/color]
    Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
    Advisable to use [color=#ffd966]7zip[/color] to extract archive.
    Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
-   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] must be above it.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
 
 [color=#ffff00][size=4]Found a problem?[/size][/color]
    Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
    Borders out of sync? Open the console and type [color=#ffd966]kb.force_rebuild_borders[/color].
-   Turn on [color=#ffd966]Enable Debug Logging[/color] in [color=#ffd966]MCM[/color] settings, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]KingdomBorders[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]KingdomBorders[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
    Thanks to [color=#ffff00]BabyLettuce[/color] for the original idea and code.

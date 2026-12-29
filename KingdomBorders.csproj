@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk;Bannerlord.BuildResourcesLite.Sdk/1.2.3.41">
 
   <PropertyGroup>
-    <Version>1.5.7.1</Version>
+    <Version>1.5.7.2</Version>
     <TargetFramework>netstandard2.0</TargetFramework>
     <ModuleId>$(MSBuildProjectName)</ModuleId>
     <ModuleName>Kingdom Borders</ModuleName>
@@ -15,5 +15,7 @@
     <PackageReference Include="Bannerlord.MCM" Version="5.12.3" IncludeAssets="compile" />
     <PackageReference Include="BUTR.Harmony.Analyzer" Version="1.0.1.50" PrivateAssets="all" IncludeAssets="runtime; build; native; contentfiles; analyzers; buildtransitive" />
   </ItemGroup>
+
+  <Import Project="Mcm\Mcm.targets" />
 
 </Project>

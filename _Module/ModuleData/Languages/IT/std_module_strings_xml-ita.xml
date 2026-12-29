@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="Prestazioni" />
 		<string id="KB_GG5BW78w88" text="Risoluzione della Griglia" />
 		<string id="KB_r5mBKIWelk" text="Risoluzione della griglia territoriale usata per calcolare i confini. Valori più alti producono confini più precisi a scapito delle prestazioni durante la ricostruzione. [Predefinito: 150]" />
-		<string id="KB_Y0GmZgp0H3" text="Attiva Registrazione di Debug" />
-		<string id="KB_mvcbyndDid" text="Scrive informazioni diagnostiche dettagliate nel file KingdomBorders.log nella cartella logs all'interno della cartella della mod. Disattiva per evitare scritture su disco non necessarie. [Predefinito: disattivato]" />
+		<string id="KB_Y0GmZgp0H3" text="Registrazione per il debug" />
+		<string id="KB_mvcbyndDid" text="Registrazione per il debug (solo in inglese). [Predefinito: disabilitato]" />
 		<string id="KB_Xsi6Fl5Zp6" text="Levigatura degli Angoli" />
 		<string id="KB_GEvl58fFtW" text="Numero di iterazioni di levigatura applicate agli angoli del confine. Valori più alti producono curve più morbide ma aumentano la geometria e il costo di ricostruzione. [Predefinito: 3]" />
 		<string id="KB_ModeOff" text="Confini: disattivati" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="Etichette con il Nome dei Regni" />
 		<string id="KB_LabelsHint" text="Mostra il nome di ogni regno e il numero di feudi/clan sopra il suo territorio quando lo zoom è lontano. [Predefinito: attivato]" />
 		<string id="KB_LabelHeight" text="Altezza delle Etichette" />
-		<string id="KB_LabelHeightHint" text="Altezza della telecamera sopra la quale vengono mostrate le etichette dei regni. Con la Registrazione di Debug attiva, il messaggio della scorciatoia mostra l'altezza attuale della telecamera. [Predefinito: 300]" />
+		<string id="KB_LabelHeightHint" text="Altezza della telecamera sopra la quale vengono mostrate le etichette dei regni. Con la Registrazione per il debug attiva, la scorciatoia scrive l'altezza attuale della telecamera nel file di registro. [Predefinito: 300]" />
 		<string id="KB_TownPlateHeight" text="Nascondi Targhette delle Città Sopra" />
 		<string id="KB_TownPlateHeightHint" text="Altezza della telecamera sopra la quale le targhette con il nome delle città vengono nascoste, come il gioco base nasconde quelle di villaggi/castelli. 0 = mai. [Predefinito: 600]" />
 		<string id="KB_Style" text="Stile del Confine" />
-		<string id="KB_StyleHint" text="Nastri continui, tratteggiati o punteggiati. [Predefinito: Solid]" />
+		<string id="KB_StyleHint" text="Nastri continui, tratteggiati o punteggiati. [Predefinito: Continuo]" />
 		<string id="KB_Emph" text="Evidenzia il Regno del Giocatore" />
 		<string id="KB_EmphHint" text="I nastri del tuo regno sono più larghi e più chiari; gli altri sono attenuati. [Predefinito: disattivato]" />
 		<string id="KB_War" text="Confini in Guerra Pulsanti" />
 		<string id="KB_WarHint" text="I nastri tra regni in guerra pulsano. [Predefinito: attivato]" />
 		<string id="KB_Glow" text="Bagliore sui Confini Cambiati di Recente" />
 		<string id="KB_GlowHint" text="Il confine appena conquistato brilla per un giorno. [Predefinito: attivato]" />
+		<string id="KB_FnDxbxR" text="Impostazioni tecniche" />
+		<string id="KB_f5lgaDL" text="Continuo" />
+		<string id="KB_9mdg8W6" text="Tratteggiato" />
+		<string id="KB_UlZisbN" text="Punteggiato" />
 	</strings>
 </base>

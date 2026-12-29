@@ -25,8 +25,8 @@
 		<string id="KB_99NOgT2Y0n" text="성능" />
 		<string id="KB_GG5BW78w88" text="격자 해상도" />
 		<string id="KB_r5mBKIWelk" text="국경 계산에 사용되는 영토 격자의 해상도입니다. 값이 높을수록 국경이 더 정밀해지지만 재생성 성능이 저하됩니다. [기본값: 150]" />
-		<string id="KB_Y0GmZgp0H3" text="디버그 로깅 활성화" />
-		<string id="KB_mvcbyndDid" text="모드 폴더 안의 logs 폴더에 있는 KingdomBorders.log 파일에 자세한 진단 정보를 기록합니다. 불필요한 디스크 쓰기를 방지하려면 비활성화하십시오. [기본값: 비활성화됨]" />
+		<string id="KB_Y0GmZgp0H3" text="디버깅을 위한 로깅" />
+		<string id="KB_mvcbyndDid" text="디버깅을 위한 로깅(영어 전용). [기본값: 비활성화]" />
 		<string id="KB_Xsi6Fl5Zp6" text="코너 스무딩" />
 		<string id="KB_GEvl58fFtW" text="국경 모서리에 적용되는 평활화 반복 횟수입니다. 값이 높을수록 곡선이 더 부드러워지지만 지오메트리와 재생성 비용이 증가합니다. [기본값: 3]" />
 		<string id="KB_ModeOff" text="국경: 끔" />
@@ -43,16 +43,20 @@
 		<string id="KB_Labels" text="왕국 이름 라벨" />
 		<string id="KB_LabelsHint" text="카메라를 축소했을 때 각 왕국의 이름과 영지/가문 수를 해당 영토 위에 표시합니다. [기본값: 활성화됨]" />
 		<string id="KB_LabelHeight" text="라벨 높이" />
-		<string id="KB_LabelHeightHint" text="왕국 라벨이 표시되기 시작하는 카메라 높이입니다. 디버그 로깅이 켜져 있으면 단축키 메시지에 현재 카메라 높이가 표시됩니다. [기본값: 300]" />
+		<string id="KB_LabelHeightHint" text="왕국 라벨이 표시되기 시작하는 카메라 높이입니다. 디버깅을 위한 로깅이 켜져 있으면 단축키를 누를 때 현재 카메라 높이가 로그 파일에 기록됩니다. [기본값: 300]" />
 		<string id="KB_TownPlateHeight" text="도시 이름표를 숨기는 높이" />
 		<string id="KB_TownPlateHeightHint" text="이 카메라 높이보다 높아지면 도시 이름표가 숨겨집니다. 기본 게임이 마을/성 이름표를 숨기는 것과 같습니다. 0 = 숨기지 않음. [기본값: 600]" />
 		<string id="KB_Style" text="국경 스타일" />
-		<string id="KB_StyleHint" text="실선, 파선 또는 점선 국경선입니다. [기본값: Solid]" />
+		<string id="KB_StyleHint" text="실선, 파선 또는 점선 국경선입니다. [기본값: 실선]" />
 		<string id="KB_Emph" text="플레이어 왕국 강조" />
 		<string id="KB_EmphHint" text="내 왕국의 국경선은 더 두껍고 밝게 표시되고, 다른 국경선은 흐리게 표시됩니다. [기본값: 비활성화됨]" />
 		<string id="KB_War" text="전쟁 중인 국경 깜박임" />
 		<string id="KB_WarHint" text="전쟁 중인 왕국 사이의 국경선이 깜박입니다. [기본값: 활성화됨]" />
 		<string id="KB_Glow" text="최근 변경된 국경 빛내기" />
 		<string id="KB_GlowHint" text="새로 얻은 국경이 하루 동안 빛납니다. [기본값: 활성화됨]" />
+		<string id="KB_FnDxbxR" text="기술 설정" />
+		<string id="KB_f5lgaDL" text="실선" />
+		<string id="KB_9mdg8W6" text="파선" />
+		<string id="KB_UlZisbN" text="점선" />
 	</strings>
 </base>
