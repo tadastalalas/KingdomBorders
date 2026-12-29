@@ -1,0 +1,121 @@
+[center][size=4]Shows [color=#93c47d]kingdom borders[/color], a [color=#93c47d]territory colour tint[/color] and [color=#93c47d]kingdom name labels[/color] on the campaign map.[/size]
+[i][color=#93c47d]The idea and original code are by [/color][color=#ffff00]BabyLettuce[/color][color=#93c47d] - I turned it into a standalone mod and expanded it.[/color][/i]
+
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+
+[img]https://i.ibb.co/7xFj0z87/Nexus-Desc.png[/img][/center]
+
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   The campaign map of the unmodded game does not show where one kingdom ends and the next one begins.
+
+[color=#e06666]   You only see the coloured names of towns, castles and villages, and have to guess the borders between them.[/color]
+[color=#ea9999]   After a long war, nothing shows you at a glance which land has changed hands.[/color]
+
+[color=#93c47d][size=4]   This mod changes that.[/size][/color]
+
+   Now you [color=#93c47d]see which land belongs to whom[/color], and the map [color=#93c47d]follows every change[/color] while you play.
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and Mod Configuration Menu, and play.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] Borders and kingdom names are there from the start, and the [color=#f1c232]M[/color] key brings in the territory tint. The settings are only there if you want to change something.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It writes nothing into your save, so you can also remove it anytime.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony and Mod Configuration Menu.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only a mod that also [color=#e06666]draws on the campaign map[/color] or [color=#e06666]hides town names[/color] overlaps with it. If you see something strange with another mod, tell me.
+
+[color=#ffff00][size=4]What's new in v1.5.7.1 (since v1.5.7.0)[/size][/color]
+[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+
+[color=#ffff00][size=4]Features[/size][/color]
+[color=#6fa8dc][size=3]Kingdom borders[/size][/color]
+[color=#ffd966]   Borders between kingdoms are drawn on the map, coloured with each kingdom's primary colour.[/color]
+[color=#93c47d]   They fade in smoothly as you zoom out and fade away when you zoom in close.[/color]
+[color=#ffd966]   They are drawn again by themselves when a town or castle changes its owner or a clan changes its kingdom.[/color]
+[color=#93c47d]   Choose a solid, dashed or dotted line, its width and the gap between two kingdoms.[/color]
+
+[color=#6fa8dc][size=3]Territory tint[/size][/color]
+[color=#ffd966]   A soft fill in the colour of the kingdom covers its land when you are zoomed far out.[/color]
+
+[color=#6fa8dc][size=3]Kingdom name labels[/size][/color]
+[color=#ffd966]   The name of each kingdom stands over its territory when you zoom out, with the number of its fiefs and clans.[/color]
+
+[color=#6fa8dc][size=3]Wars and conquests[/size][/color]
+[color=#ffd966]   Borders between kingdoms at war pulse.[/color]
+[color=#93c47d]   Newly gained borders glow for one day.[/color]
+
+[color=#6fa8dc][size=3]Your own kingdom[/size][/color]
+[color=#ffd966]   Show only the borders of your own kingdom, or make them wider and brighter than the others. Both are off by default.[/color]
+
+[color=#6fa8dc][size=3]Town names[/size][/color]
+[color=#ffd966]   Names of towns are hidden when you are zoomed far out, the same way the game hides villages and castles.[/color]
+
+[color=#6fa8dc][size=3]One key to switch[/size][/color]
+   Press [color=#f1c232]M[/color] to go through the views: off, borders, borders with territory tint, only territory tint.
+[color=#ffd966]   You can choose another key, also together with Ctrl, Alt or Shift.[/color]
+
+[center][color=#6fa8dc][size=4]Additional languages included (using AI translation)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
+
+[color=#ffff00][size=4]Settings[/size][/color]
+[color=#6fa8dc]Visibility[/color]
+[color=#ffd966]   Fade Start Height[/color] - 0 to 300, default [color=#93c47d]30[/color]
+[color=#ffd966]   Full Opacity Height[/color] - 50 to 500, default [color=#93c47d]300[/color]
+[color=#ffd966]   Toggle Borders Hotkey[/color] - default [color=#93c47d]M[/color] (e.g. B, Alt+B, Ctrl+Shift+F5)
+[color=#ffd966]   Only Player Kingdom Borders[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Territory Tint[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Territory Tint Opacity[/color] - 0.05 to 0.50, default [color=#93c47d]0.15[/color]
+[color=#ffd966]   Kingdom Name Labels[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Label Height[/color] - 20 to 300, default [color=#93c47d]300[/color]
+[color=#ffd966]   Hide Town Nameplates Above[/color] - 0 to 800, default [color=#93c47d]600[/color] (0 = never)
+[color=#6fa8dc]Appearance[/color]
+[color=#ffd966]   Border Width[/color] - 0.5 to 5.0, default [color=#93c47d]1.05[/color]
+[color=#ffd966]   Border Gap[/color] - 0.00 to 2.00, default [color=#93c47d]0.30[/color]
+[color=#ffd966]   Height Offset[/color] - 0.10 to 3.00, default [color=#93c47d]0.55[/color] (raise it if borders clip into mountains)
+[color=#ffd966]   Corner Smoothing[/color] - 0 to 6, default [color=#93c47d]3[/color]
+[color=#ffd966]   Border Style[/color] - Solid / Dashed / Dotted, default [color=#93c47d]Solid[/color]
+[color=#ffd966]   Emphasize Player Kingdom[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Pulse Borders At War[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Glow Recently Changed Borders[/color] - default [color=#6aa84f]on[/color]
+[color=#6fa8dc]Performance[/color]
+[color=#ffd966]   Grid Resolution[/color] - 50 to 300, default [color=#93c47d]150[/color] (higher = more precise borders, but drawing them again takes longer)
+[color=#ffd966]   Enable Debug Logging[/color] - default [color=#e06666]off[/color]
+[color=#6fa8dc]Experimental[/color]
+[color=#ffd966]   Show Borders on Water[/color] - default [color=#e06666]off[/color]
+
+   Change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+
+[color=#ffff00][size=4]Game versions[/size][/color]
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
+
+[color=#ffff00][size=4]Compatibility[/size][/color]
+   Can be added/removed [color=#93c47d]anytime[/color].
+   Does [color=#93c47d]not add data[/color] to save game files.
+   One small Harmony patch (town names on the map). Everything else uses campaign events.
+
+[color=#ffff00][size=4]Requirements[/size][/color]
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url]
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url]
+
+[color=#ffff00][size=4]Installation[/size][/color]
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] must be above it.
+
+[color=#ffff00][size=4]Found a problem?[/size][/color]
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Borders out of sync? Open the console and type [color=#ffd966]kb.force_rebuild_borders[/color].
+   Turn on [color=#ffd966]Enable Debug Logging[/color] in [color=#ffd966]MCM[/color] settings, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]KingdomBorders[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+
+[color=#a4c2f4]General Credits:[/color]
+   Thanks to [color=#ffff00]BabyLettuce[/color] for the original idea and code.
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/KingdomBorders]https://github.com/tadastalalas/KingdomBorders[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

@@ -1,0 +1,18 @@
+# Builds the mod after every push. A version higher than the one on Nexus is published there.
+# How it works: https://github.com/tadastalalas/BannerlordModRelease
+name: Build and release
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  release:
+    uses: tadastalalas/BannerlordModRelease/.github/workflows/release.yml@main
+    with:
+      archive-old: false   # only for the first latest-only release, then delete both lines
+    permissions:
+      contents: write
+    secrets:
+      NEXUSMODS_API_KEY: ${{ secrets.NEXUSMODS_API_KEY }}
+      DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}

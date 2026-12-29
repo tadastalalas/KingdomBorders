@@ -1,3 +1,7 @@
+KB v1.5.7.1 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+
 KB v1.5.7.0 :
 
 - Added kingdom labels when zoomed out, with a hotkey to toggle them on/off.

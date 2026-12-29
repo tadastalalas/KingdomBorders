@@ -22,8 +22,7 @@ namespace KingdomBorders
         protected override void OnSubModuleLoad()
         {
             base.OnSubModuleLoad();
-            // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, and in an
-            // optimized (Release) build on .NET Framework that is the loader's assembly, so no patch is applied.
+            // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack.
             new Harmony("KingdomBorders").PatchAll(typeof(SubModule).Assembly);
         }
 
