@@ -1,7 +1,7 @@
 [center][size=4]Shows [color=#93c47d]kingdom borders[/color], a [color=#93c47d]territory colour tint[/color] and [color=#93c47d]kingdom name labels[/color] on the campaign map.[/size]
 [i][color=#93c47d]The idea and original code are by [/color][color=#ffff00]BabyLettuce[/color][color=#93c47d] - I turned it into a standalone mod and expanded it.[/color][/i]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.8. And legacy 1.4.8.[/size][/color]
 
 [img]https://i.ibb.co/7xFj0z87/Nexus-Desc.png[/img][/center]
 
@@ -24,10 +24,10 @@
 [color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony.
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only a mod that also [color=#e06666]draws on the campaign map[/color] or [color=#e06666]hides town names[/color] overlaps with it. If you see something strange with another mod, tell me.
 
-[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
-[color=#ffd966]   Mod Configuration Menu is now optional. Without it, you change the settings in a file in the mod folder.[/color]
-[color=#93c47d]   The names of the border styles in the settings are translated.[/color]
-[color=#ffd966]   "Enable Debug Logging" is now called "Logging for debugging". It only writes to the log file, no longer to the map. If you had it on, turn it on again.[/color]
+[color=#ffff00][size=4]What's new in v1.5.8.0 (since v1.5.7.2)[/size][/color]
+[color=#ffd966]   Updated for game version 1.5.8 (War Sails 1.3.8).[/color]
+[color=#93c47d]   Harmony 2.4.3 or newer is now required.[/color]
+[color=#ffd966]   Improved the Traditional and Simplified Chinese translations: they now use the game's own words.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
 [color=#6fa8dc][size=3]Kingdom borders[/size][/color]
@@ -90,7 +90,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]KingdomBorders[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
+[color=#93c47d]   1.5.8[/color]. For 1.4.8, use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
    Can be added/removed [color=#93c47d]anytime[/color].
